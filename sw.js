@@ -7,9 +7,10 @@
  */
 'use strict';
 const PREFIX = 'ufg-web:';
-const CACHE = 'ufg-web:1.0.0-431a1531b3';
+const CACHE = 'ufg-web:1.0.0-1bac2fb13a';
 const FILES = [
   "./",
+  "gate.js",
   "icons/apple-touch-icon.png",
   "icons/icon-192.png",
   "icons/icon-512.png",

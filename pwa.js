@@ -38,6 +38,8 @@
     '.ufg-install .ufg-row{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}' +
     '.ufg-install button{font:700 15px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;border:0;border-radius:999px;padding:10px 18px;min-height:44px;cursor:pointer}' +
     '.ufg-install .ufg-go{background:#22C55E;color:#06220F}.ufg-install .ufg-no{background:rgba(255,255,255,.12);color:#EEF3EF}' +
+    'body:has(.welcome) .ufg-install{bottom:auto;top:calc(12px + env(safe-area-inset-top))}' +          // never over the first buttons
+    '@media (min-width:901px){.ufg-install{left:auto;right:24px;bottom:24px;max-width:420px}}' +
     '.ufg-share{display:inline-block;vertical-align:-3px;width:16px;height:18px}';
 
   var shareIcon = '<svg class="ufg-share" viewBox="0 0 16 20" aria-label="Share" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 13V2M4.5 5.5 8 2l3.5 3.5M5 8.5H3v9.5h10V8.5h-2"/></svg>';
